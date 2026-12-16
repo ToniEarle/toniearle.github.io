@@ -11,6 +11,7 @@ Edit `data/config.json`:
 - `profiles.openAlexAuthorId` / `profiles.semanticScholarId` *(optional)*: Extra fallbacks in case Google Scholar rate-limits GitHub Actions
 - `profiles.substackUrl`: e.g. `https://yourname.substack.com`
 - `profiles.linkedinUrl`: Your LinkedIn profile URL
+- `profiles.cvGoogleDocUrl`: Share or Publish-to-web link for your Google Doc CV
 - `profiles.email`: Your contact email
 
 Once `data/config.json` is pushed to `main`, GitHub Actions (`.github/workflows/sync-feeds.yml`) automatically runs weekly (and on config/post changes) to update:

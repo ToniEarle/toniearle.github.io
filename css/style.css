@@ -815,6 +815,15 @@ code, pre {
     background: #ffffff;
 }
 
+.cv-frame-wrap iframe {
+    width: 100%;
+    height: 80vh;
+    min-height: 760px;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    background: #ffffff;
+}
+
 /* Publications Controls & Items */
 .filter-toolbar {
     display: flex;
