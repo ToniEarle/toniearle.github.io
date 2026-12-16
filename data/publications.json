@@ -1,36 +1,17 @@
 {
   "lastSynced": "2026-12-16",
-  "source": "Google Scholar + OpenAlex",
+  "source": "OpenAlex",
   "metrics": {
     "totalPublications": 12,
-    "totalCitations": 73,
-    "hIndex": 5
+    "totalCitations": 75,
+    "hIndex": null
   },
   "publications": [
     {
-      "id": "gs-examining-students-code-comprehension-with-llms-",
-      "title": "Examining Students' Code Comprehension with LLMs in Block-and Text-Based Programming",
-      "authors": "Shan Zhang, Toni V. Earle-Randell, Priyadharshini Ganapathy Prasad, Zifeng Liu, Yang Shi, Suma Bhat, Maya Israel, Anthony F. Botelho",
-      "year": 2026,
-      "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
-      "type": "Publication",
-      "citations": 2,
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:W7OEmFMy1HYC",
-      "doiUrl": "https://doi.org/10.1145/3770761.3777328",
-      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3770761.3777328",
-      "abstract": "Understanding how students reason about code is essential for providing tailored scaffolding in computer science (CS) education. Prior work has used think-aloud protocols with the Structure of the Observed Learning Outcomes (SOLO) taxonomy to examine students' code comprehension and programming levels. However, analyzing such data is labor-intensive and requires expert judgment. Recent advances in large language models (LLMs) offer a promising avenue for scaling this analysis, though their reliability for fine-grained coding remains uncertain. To address this gap, our study investigates the extent to which GPT-5 and 4o can classify SOLO levels and identify code-comprehension strategies from think-aloud transcripts of 27 high-school students working on block-based and text-based tasks. Results show modest alignment with human ratings for SOLO, with one-shot prompting improving agreement over zero-shot, though distinctions between adjacent lower levels (e.g., Prestructural 1 vs. 2) remained difficult. Strategy detection demonstrated stronger performance, achieving accuracies of 75–77% (block) and 62–67% (text), particularly for surface-visible strategies such as 'walkthroughs', 'control-structure identification', and 'pattern recognition', but weaker for less frequent, abstract, meta-cognitive strategies such as 'strategizing' (planning an approach) or 'thoroughness' (systematically checking work). These findings highlight both the potential and the limitations of using GPT-5 and 4o to analyze think-aloud data. While this work represents an initial step, with plans to examine more models, our preliminary results indicate that a human-in-the-loop approach is essential to ensure reliability and interpretive depth. Future work will extend this evaluation to other LLMs to better understand their role in supporting instructional decision-making.",
-      "tags": [
-        "Comprehension",
-        "Computer science",
-        "Coding (social sciences)",
-        "Reliability (semiconductor)"
-      ]
-    },
-    {
-      "id": "gs-benefits-and-drawbacks-of-sharing-heart-rate-dat",
-      "title": "Benefits and Drawbacks of Sharing Heart Rate Data during Collaborative Exercise: A Qualitative Study",
+      "id": "oa-benefits-and-drawbacks-of-sharing-heart-rate-dat",
+      "title": "Benefits and Drawbacks of Sharing Heart Rate Data During Collaborative Exercise: A Qualitative Study",
       "authors": "Wesly S. Menard, Kevin Childs, Oluwatomisin Obajemu, Toni V. Earle-Randell, Kristy Elizabeth Boyer",
-      "type": "Publication",
+      "type": "Conference Paper",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:Tyk-4Ss8FVUC",
       "year": 2026,
       "venue": "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
@@ -44,12 +25,31 @@
       "citations": 1
     },
     {
-      "id": "gs-a-near-peer-reflective-agent-for-k-12-collaborat",
+      "id": "oa-examining-students-code-comprehension-with-llms-",
+      "title": "Examining Students' Code Comprehension with LLMs in Block- and Text-Based Programming",
+      "authors": "Shan Zhang, Toni V. Earle-Randell, Priyadharshini Ganapathy Prasad, Zifeng Liu, Yang Shi, Suma Bhat, Maya Israel, Anthony F. Botelho",
+      "year": 2026,
+      "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+      "type": "Conference Paper",
+      "citations": 1,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:W7OEmFMy1HYC",
+      "doiUrl": "https://doi.org/10.1145/3770761.3777328",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3770761.3777328",
+      "abstract": "Understanding how students reason about code is essential for providing tailored scaffolding in computer science (CS) education. Prior work has used think-aloud protocols with the Structure of the Observed Learning Outcomes (SOLO) taxonomy to examine students' code comprehension and programming levels. However, analyzing such data is labor-intensive and requires expert judgment. Recent advances in large language models (LLMs) offer a promising avenue for scaling this analysis, though their reliability for fine-grained coding remains uncertain. To address this gap, our study investigates the extent to which GPT-5 and 4o can classify SOLO levels and identify code-comprehension strategies from think-aloud transcripts of 27 high-school students working on block-based and text-based tasks. Results show modest alignment with human ratings for SOLO, with one-shot prompting improving agreement over zero-shot, though distinctions between adjacent lower levels (e.g., Prestructural 1 vs. 2) remained difficult. Strategy detection demonstrated stronger performance, achieving accuracies of 75–77% (block) and 62–67% (text), particularly for surface-visible strategies such as 'walkthroughs', 'control-structure identification', and 'pattern recognition', but weaker for less frequent, abstract, meta-cognitive strategies such as 'strategizing' (planning an approach) or 'thoroughness' (systematically checking work). These findings highlight both the potential and the limitations of using GPT-5 and 4o to analyze think-aloud data. While this work represents an initial step, with plans to examine more models, our preliminary results indicate that a human-in-the-loop approach is essential to ensure reliability and interpretive depth. Future work will extend this evaluation to other LLMs to better understand their role in supporting instructional decision-making.",
+      "tags": [
+        "Comprehension",
+        "Computer science",
+        "Coding (social sciences)",
+        "Reliability (semiconductor)"
+      ]
+    },
+    {
+      "id": "oa-a-near-peer-reflective-agent-for-k-12-collaborat",
       "title": "A Near-Peer Reflective Agent for K-12 Collaborative Problem-Solving",
       "authors": "Toni V. Earle-Randell",
       "year": 2026,
-      "venue": "International Conference on Artificial Intelligence in Education, 396-401, 2026",
-      "type": "Publication",
+      "venue": "Communications in computer and information science",
+      "type": "Conference Paper",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:eQOLeE2rZwMC",
       "doiUrl": "https://doi.org/10.1007/978-3-032-29794-5_61",
       "tags": [
@@ -61,12 +61,12 @@
       "citations": 0
     },
     {
-      "id": "gs-investigating-high-school-students-code-comprehe",
+      "id": "oa-investigating-high-school-students-code-comprehe",
       "title": "Investigating High School Students' Code Comprehension and Strategy Use Across Block-Based and Text-Based Programming",
       "authors": "Shan Zhang, Priyadharshini Ganapathy Prasad, Toni V. Earle-Randell, Yang Shi, Suma Bhat, Maya Israel",
       "year": 2026,
       "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
-      "type": "Publication",
+      "type": "Conference Paper",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:Y0pCki6q_DkC",
       "doiUrl": "https://doi.org/10.1145/3770761.3777331",
       "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3770761.3777331",
@@ -80,12 +80,12 @@
       "citations": 0
     },
     {
-      "id": "gs-designing-for-collaboration-an-engineering-noteb",
-      "title": "Designing for Collaboration: An Engineering Notebook to Scaffold Collaborative Problem-Solving in Middle School Robotics",
+      "id": "oa-designing-for-collaboration-an-engineering-noteb",
+      "title": "Designing for collaboration: An engineering notebook to scaffold collaborative problem-solving in middle school robotics",
       "authors": "Toni V. Earle-Randell, Chris Palaguachi, Joanne R. Barrett, Jennie Lee, Jina Kang, Maya Israel, Emmanuel Dorley, Kristy Elizabeth Boyer, H. Chad Lane",
       "year": 2026,
-      "venue": "🏅 Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference",
-      "type": "Publication",
+      "venue": "Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference",
+      "type": "Conference Paper",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:YsMSGLbcyi4C",
       "doiUrl": "https://doi.org/10.22318/cscl2026.947792",
       "pdfUrl": "https://repository.isls.org/bitstream/1/12515/1/CSCL2026_494-498.pdf",
@@ -99,13 +99,13 @@
       "citations": 0
     },
     {
-      "id": "gs-how-virtual-agents-can-shape-human-human-collabo",
-      "title": "How virtual agents can shape human-human collaboration: a systematic review",
+      "id": "oa-how-virtual-agents-can-shape-human-human-collabo",
+      "title": "How Virtual Agents Can Shape Human-Human Collaboration: A Systematic Review",
       "authors": "Toni V. Earle-Randell, Shan Zhang, Noah L. Schroeder, Kristy Elizabeth Boyer, Emmanuel Dorley",
       "year": 2025,
-      "venue": "International Conference on Artificial Intelligence in Education, 468-486, 2025",
-      "type": "Publication",
-      "citations": 5,
+      "venue": "Lecture notes in computer science",
+      "type": "Conference Paper",
+      "citations": 3,
       "doiUrl": "https://doi.org/10.1007/978-3-031-98420-4_33",
       "pdfUrl": "",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:zYLM7Y9cAGgC",
@@ -119,12 +119,12 @@
       ]
     },
     {
-      "id": "gs-engaging-with-natural-language-processing-an-exp",
-      "title": "Engaging with Natural Language Processing: An Exploratory Study across Multiple Middle School Grades",
+      "id": "oa-engaging-with-natural-language-processing-an-exp",
+      "title": "Engaging with natural language processing: An exploratory study across multiple middle school grades",
       "authors": "Srijita Chakraburty, Daria Smyslova, Cindy E. Hmelo‐Silver, Krista D. Glazewski, Oluwatomisin Obajemu, Christine Fry Wise, Toni V. Earle-Randell, Tom McKlin, Kristy Elizabeth Boyer",
       "year": 2025,
       "venue": "Proceedings of the International Conference of the Learning Sciences",
-      "type": "Publication",
+      "type": "Conference Paper",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:IjCSPb-OGe4C",
       "doiUrl": "https://doi.org/10.22318/icls2025.108028",
       "pdfUrl": "https://repository.isls.org//bitstream/1/11276/1/ICLS2025_1369-1373.pdf",
@@ -138,13 +138,13 @@
       "citations": 1
     },
     {
-      "id": "gs-integrating-natural-language-processing-in-middl",
-      "title": "Integrating natural language processing in middle school science classrooms: An experience report",
+      "id": "oa-integrating-natural-language-processing-in-middl",
+      "title": "Integrating Natural Language Processing in Middle School Science Classrooms: An Experience Report",
       "authors": "Gloria Ashiya Katuka, Srijita Chakraburty, Hyejeong Lee, Sunny Dhama, Toni V. Earle-Randell, Mehmet Celepkolu, Kristy Elizabeth Boyer, Krista D. Glazewski, Cindy E. Hmelo‐Silver, Tom McKlin",
       "year": 2024,
-      "venue": "🏆 ACM Technical Symposium on Computer Science Education (SIGCSE)",
-      "type": "Publication",
-      "citations": 28,
+      "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+      "type": "Conference Paper",
+      "citations": 29,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:d1gkVwhDpl0C",
       "doiUrl": "https://doi.org/10.1145/3626252.3630881",
       "abstract": "With the increasing prevalence of large language models (LLMs) such as ChatGPT, there is a growing need to integrate natural language processing (NLP) into K-12 education to better prepare young learners for the future AI landscape. NLP, a sub-field of AI that serves as the foundation of LLMs and many advanced AI applications, holds the potential to enrich learning in core subjects in K-12 classrooms. In this experience report, we present our efforts to integrate NLP into science classrooms with 98 middle school students across two US states, aiming to increase students' experience and engagement with NLP models through textual data analyses and visualizations. We designed learning activities, developed an NLP-based interactive visualization platform, and facilitated classroom learning in close collaboration with middle school science teachers. This experience report aims to contribute to the growing body of work on integrating NLP into K-12 education by providing insights and practical guidelines for practitioners, researchers, and curriculum designers.",
@@ -156,13 +156,13 @@
       ]
     },
     {
-      "id": "gs-the-impact-of-near-peer-virtual-agents-on-comput",
+      "id": "oa-the-impact-of-near-peer-virtual-agents-on-comput",
       "title": "The impact of near-peer virtual agents on computer science attitudes and collaborative dialogue",
       "authors": "Toni V. Earle-Randell, Joseph B. Wiggins, Yingbo Ma, Mehmet Celepkolu, Dolly Bounajim, Zhikai Gao, Julianna Martinez Ruiz, Kristy Elizabeth Boyer, Maya Israel, Collin F. Lynch, Eric Wiebe",
       "year": 2024,
-      "venue": "International Journal of Child-Computer Interaction 40, 100646, 2024",
-      "type": "Publication",
-      "citations": 11,
+      "venue": "International Journal of Child-Computer Interaction",
+      "type": "Article",
+      "citations": 14,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:2osOgNQ5qMEC",
       "doiUrl": "https://doi.org/10.1016/j.ijcci.2024.100646",
       "pdfUrl": "https://www.sciencedirect.com/science/article/am/pii/S221286892400014X",
@@ -174,12 +174,12 @@
       ]
     },
     {
-      "id": "gs-predicting-and-analyzing-students-higher-order-q",
+      "id": "oa-predicting-and-analyzing-students-higher-order-q",
       "title": "Predicting and Analyzing Students’ Higher-Order Questions in Collaborative Problem-Solving",
       "authors": "Shan ZHANG, Toni V. Earle-Randell, Qian SHEN, Anthony F. Botelho, Maya Israel, Kristy Elizabeth Boyer, Collin F. Lynch, Eric Wiebe",
       "year": 2024,
-      "venue": "🏅International Conference on Computers in Education, 2024",
-      "type": "Publication",
+      "venue": "International Conference on Computers in Education",
+      "type": "Conference Paper",
       "citations": 5,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:UeHWp8X0CEIC",
       "doiUrl": "https://doi.org/10.58459/icce.2024.4807",
@@ -193,12 +193,12 @@
       ]
     },
     {
-      "id": "gs-confusion-conflict-consensus-modeling-dialogue-p",
-      "title": "Confusion, conflict, consensus: Modeling dialogue processes during collaborative learning with hidden markov models",
+      "id": "oa-confusion-conflict-consensus-modeling-dialogue-p",
+      "title": "Confusion, Conflict, Consensus: Modeling Dialogue Processes During Collaborative Learning with Hidden Markov Models",
       "authors": "Toni V. Earle-Randell, Joseph B. Wiggins, Julianna Martinez Ruiz, Mehmet Celepkolu, Kristy Elizabeth Boyer, Collin F. Lynch, Maya Israel, Eric Wiebe",
       "year": 2023,
-      "venue": "🏆International Conference on Artificial Intelligence in Education, 615-626, 2023",
-      "type": "Publication",
+      "venue": "Lecture notes in computer science",
+      "type": "Conference Paper",
       "citations": 16,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:u-x6o8ySG0sC",
       "doiUrl": "https://doi.org/10.1007/978-3-031-36272-9_50",
@@ -210,12 +210,12 @@
       ]
     },
     {
-      "id": "gs-building-the-dream-team-children-s-reactions-to-",
+      "id": "oa-building-the-dream-team-children-s-reactions-to-",
       "title": "Building the dream team: children's reactions to virtual agents that model collaborative talk",
       "authors": "Joseph B. Wiggins, Toni V. Earle-Randell, Dolly Bounajim, Yingbo Ma, Julianna Martinez Ruiz, Ruohan Liu, Mehmet Celepkolu, Maya Israel, Eric Wiebe, Collin F. Lynch, Kristy Elizabeth Boyer",
       "year": 2022,
-      "venue": "🏅 ACM International Conference on Intelligent Virtual Agents (IVA)",
-      "type": "Publication",
+      "venue": "ACM International Conference on Intelligent Virtual Agents (IVA)",
+      "type": "Conference Paper",
       "citations": 5,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:u5HHmVD_uO8C",
       "doiUrl": "https://doi.org/10.1145/3514197.3549683",
