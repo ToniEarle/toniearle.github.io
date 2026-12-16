@@ -1,0 +1,15 @@
+{
+  "feedUrl": "",
+  "substackUrl": "https://YOUR_SUBSTACK.substack.com",
+  "lastSynced": "2026-12-15",
+  "posts": [
+    {
+      "id": "substack-sample-1",
+      "title": "Welcome to My Substack Notes (Connect Your Feed)",
+      "date": "2026-12-15",
+      "url": "https://YOUR_SUBSTACK.substack.com",
+      "excerpt": "Once you add your Substack URL to data/config.json, the GitHub Action automatically pulls your latest essays from your Substack RSS feed right into this window.",
+      "tags": ["Substack", "AI in Education"]
+    }
+  ]
+}

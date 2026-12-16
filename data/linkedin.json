@@ -1,0 +1,25 @@
+{
+  "_instructions": "To embed a real LinkedIn post, paste its post URL (containing -share-..., -ugcPost-..., or -activity-...) or Embed iframe src into postUrl or embedUrl.",
+  "profileUrl": "https://www.linkedin.com/in/toni-e-r",
+  "lastUpdated": "2026-12-15",
+  "posts": [
+    {
+      "id": "li-dissertation-proposal",
+      "date": "2026-12-15",
+      "headline": "PhD Candidate — Dissertation Proposal",
+      "summary": "",
+      "tags": ["PhDCandidate", "DissertationProposal", "GatorNation"],
+      "postUrl": "https://www.linkedin.com/posts/toni-e-r_phdcandidate-dissertationproposal-gatornation-share-7526072589434200064-L8dB",
+      "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:share:7526072589434200064"
+    },
+    {
+      "id": "li-aied-2025",
+      "date": "2025-04-15",
+      "headline": "Paper Accepted at AIED 2025!",
+      "summary": "Excited to share that our systematic review, \"How Virtual Agents Can Shape Human-Human Collaboration,\" was accepted at Artificial Intelligence in Education (AIED)! Grateful to my co-authors Shan Zhang, Noah Schroeder, Kristy E. Boyer, and Emmanuel Dorley.",
+      "tags": ["AIED2025", "EdTech", "CollaborativeLearning"],
+      "postUrl": "https://www.linkedin.com/in/toni-e-r",
+      "embedUrl": ""
+    }
+  ]
+}

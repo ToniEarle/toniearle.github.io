@@ -1,68 +1,337 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Toni Earle-Randell - Academic Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Toni Earle-Randell | Home</title>
+    <meta name="description"
+        content="Toni Earle-Randell — PhD Candidate in Human-Centered Computing at the University of Florida researching collaborative problem-solving, conversational agents, and AI in education.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
-    <!-- Add Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <header>
-        <div class="container">
-            <div class="logo">
-                <h1><i class="fas fa-leaf"></i> Toni Earle-Randell</h1> Ed Tech Enthusiast
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="personal.html">Personal</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+    <div class="os-shell">
+        <div class="browser-frame">
+            <!-- Top OS Bar -->
+            <header class="browser-topbar">
+                <div class="window-dots" aria-hidden="true">
+                    <span class="dot dot--lime"></span>
+                    <span class="dot dot--cream"></span>
+                    <span class="dot dot--teal"></span>
+                </div>
+                <a class="os-brand" href="index.html">TONI_OS // v2.6</a>
+                <div class="os-status">
+                    <span class="os-status-pill">
+                        <span class="status-led" aria-hidden="true"></span>
+                        <span id="os-clock">Gainesville, FL</span>
+                    </span>
+                </div>
+            </header>
+
+            <!-- Browser Folder Tabs -->
+            <nav class="browser-tabs-bar" aria-label="Main navigation">
+                <ul class="nav-tabs">
+                    <li><a class="nav-tab is-active" href="index.html">Home</a></li>
+                    <li><a class="nav-tab" href="research.html">Research</a></li>
+                    <!-- Hidden until ready to publish: <li><a class="nav-tab" href="blog.html">Writing &amp; Substack</a></li> -->
+                    <li><a class="nav-tab" href="personal.html">Personal</a></li>
+                    <li><a class="nav-tab" href="contact.html">Contact</a></li>
                 </ul>
             </nav>
+
+            <!-- Address Bar + Layout Reset -->
+            <div class="address-bar-row">
+                <div class="address-input" aria-label="Page address">
+                    <span>https://</span><strong>toniearle.github.io</strong><span>/desktop</span>
+                </div>
+                <button id="reset-layout-btn" class="layout-reset-btn" type="button"
+                    title="Snap draggable windows back into grid">
+                    Reset Desktop
+                </button>
+            </div>
+
+            <!-- Main Desktop Canvas -->
+            <main class="desktop-surface">
+                <div class="desktop-workspace">
+                    <!-- Left Desktop Icon Dock -->
+                    <aside class="desktop-dock" aria-label="Desktop shortcuts">
+                        <a class="dock-item is-active" href="index.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="13" rx="2" />
+                                    <path d="M8 21h8M12 17v4" />
+                                </svg>
+                            </span>
+                            <span class="dock-label">desktop</span>
+                        </a>
+                        <a class="dock-item" href="research.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                                </svg>
+                            </span>
+                            <span class="dock-label">papers</span>
+                        </a>
+                        <!-- Hidden until ready to publish:
+                        <a class="dock-item" href="blog.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 20h9"/>
+                                    <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+                                </svg>
+                            </span>
+                            <span class="dock-label">notes</span>
+                        </a>
+                        -->
+                        <a class="dock-item" href="personal.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z" />
+                                </svg>
+                            </span>
+                            <span class="dock-label">personal</span>
+                        </a>
+                        <a class="dock-item" href="contact.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                                    <path d="m3 7 9 6 9-6" />
+                                </svg>
+                            </span>
+                            <span class="dock-label">mail</span>
+                        </a>
+                    </aside>
+
+                    <!-- Windows Area -->
+                    <div>
+                        <!-- Hero Banner Window (Chartreuse-to-Teal Gradient) -->
+                        <section class="retro-window hero-banner-window" aria-label="Introduction">
+                            <div class="window-titlebar window-titlebar--teal">
+                                <div class="window-titlebar-left">
+                                    <span class="window-title-text">WELCOME.EXE — TONI EARLE-RANDELL</span>
+                                </div>
+                                <div class="window-controls">
+                                    <button class="win-btn" type="button" data-win-action="minimize"
+                                        aria-expanded="true" aria-label="Minimize window">−</button>
+                                </div>
+                            </div>
+                            <div class="window-body window-body--flush">
+                                <div class="hero-gradient-panel hero-gradient-panel--teal">
+                                    <div class="hero-avatar-frame">
+                                        <img src="images/toniheadshot.jpeg" alt="Portrait of Toni Earle-Randell">
+                                    </div>
+                                    <div class="hero-copy">
+                                        <span class="hero-kicker" data-config-text="tagline">Collaborative
+                                            Problem-Solving | Conversational Agents | AI in Education</span>
+                                        <h1 class="hero-title" data-config-text="siteTitle">Toni Earle-Randell</h1>
+                                        <p class="hero-subtitle">
+                                            I'm a PhD Candidate in Human-Centered Computing at the <strong>University of
+                                                Florida</strong>,
+                                            researching how pedagogical &amp; conversational agents can support
+                                            collaborative learning
+                                            with K-12 students in the LearnDialogue Lab, Intelligent Agent Research
+                                            Group (IARG), &amp; INVITE AI Institute.
+                                        </p>
+                                        <div class="hero-actions">
+                                            <a class="btn-retro" href="research.html">Browse Publications →</a>
+                                            <!-- Hidden until ready to publish: <a class="btn-retro btn-retro--cream" href="blog.html">Read Writing &amp; Substack</a> -->
+                                            <a class="btn-retro btn-retro--teal" href="#"
+                                                data-config-href="profiles.googleScholarUrl" target="_blank"
+                                                rel="noopener noreferrer">Google Scholar ↗</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Draggable Window Collage Grid -->
+                        <div class="window-grid">
+                            <!-- Window 1: who-am-i.txt -->
+                            <section class="retro-window col-span-7" data-draggable="true"
+                                aria-label="About and Research Focus">
+                                <div class="window-titlebar">
+                                    <div class="window-titlebar-left">
+                                        <span class="window-title-text">who-am-i.txt (drag me)</span>
+                                    </div>
+                                    <div class="window-controls">
+                                        <button class="win-btn" type="button" data-win-action="minimize"
+                                            aria-expanded="true" aria-label="Minimize window">−</button>
+                                    </div>
+                                </div>
+                                <div class="window-body">
+                                    <h2 style="margin-bottom: 8px;">Research &amp; Digital Desk</h2>
+                                    <p style="margin-top: 0;">
+                                        My work sits at the intersection of <strong>Human-Centered Computing</strong>,
+                                        <strong>Computer Science Education</strong>, and <strong>Artificial Intelligence
+                                            in Education</strong>.
+                                        I investigate how virtual agents can scaffold group dialogue, nurture productive
+                                        collaboration, and help K-12 learners feel heard while solving complex problems
+                                        together.
+                                    </p>
+
+                                    <!-- Retro Storage/Allocation Meter -->
+                                    <div class="meter-box">
+                                        <div class="meter-header">
+                                            <span>TONI_HD // RESEARCH FOCUS</span>
+                                            <span>100% CURIOUS</span>
+                                        </div>
+                                        <div class="meter-bar" role="img" aria-label="Research focus breakdown">
+                                            <span class="meter-seg-1" title="Collaborative Learning"></span>
+                                            <span class="meter-seg-2" title="Conversational Agents"></span>
+                                            <span class="meter-seg-3" title="K-12 CS Education"></span>
+                                            <span class="meter-seg-4" title="Creative Side Projects"></span>
+                                        </div>
+                                        <div class="meter-legend">
+                                            <span class="legend-item"><span class="legend-swatch"
+                                                    style="background: var(--chartreuse);"></span> Collaborative
+                                                Learning</span>
+                                            <span class="legend-item"><span class="legend-swatch"
+                                                    style="background: #8bb826;"></span> Pedagogical Agents</span>
+                                            <span class="legend-item"><span class="legend-swatch"
+                                                    style="background: var(--teal-deep);"></span> K-12 CS Ed</span>
+                                            <span class="legend-item"><span class="legend-swatch"
+                                                    style="background: #f2d149;"></span> Art &amp; Writing</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <!-- Window 2: terminal.sh -->
+                            <section class="retro-window col-span-5" data-draggable="true"
+                                aria-label="Current Status Terminal">
+                                <div class="window-titlebar window-titlebar--moss">
+                                    <div class="window-titlebar-left">
+                                        <span class="window-title-text">status_terminal.sh</span>
+                                    </div>
+                                    <div class="window-controls">
+                                        <button class="win-btn" type="button" data-win-action="minimize"
+                                            aria-expanded="true" aria-label="Minimize window">−</button>
+                                    </div>
+                                </div>
+                                <div class="window-body">
+                                    <div class="terminal-block">
+                                        <div class="terminal-line"><span class="terminal-prompt">$</span> who-am-i</div>
+                                        <div class="terminal-line terminal-muted">toni-earle-randell @
+                                            university-of-florida</div>
+                                        <div class="terminal-line" style="margin-top: 8px;"><span
+                                                class="terminal-prompt">$</span> working on...</div>
+                                        <div class="terminal-line terminal-muted" data-config-text="nowStatus.focus">
+                                            Finishing my dissertation!</div>
+                                        <div class="terminal-line" style="margin-top: 8px;"><span
+                                                class="terminal-prompt">$</span> reading...</div>
+                                        <div class="terminal-line terminal-muted" data-config-text="nowStatus.reading">
+                                            Literature on socially shared regulation of learning...and Dungeon Crawler
+                                            Carl</div>
+                                        <div class="terminal-line" style="margin-top: 8px;"><span
+                                                class="terminal-prompt">$</span> my research labs</div>
+                                        <div class="terminal-line">LearnDialogue/ &nbsp; IARG/ &nbsp; INVITE-AI/</div>
+                                    </div>
+                                    <div class="chip-list" style="margin-top: 12px;">
+                                        <a class="chip chip--chartreuse" href="https://www.learndialogue.org/"
+                                            target="_blank" rel="noopener noreferrer">LearnDialogue Lab ↗</a>
+                                        <a class="chip chip--chartreuse" href="https://iarg.cise.ufl.edu/"
+                                            target="_blank" rel="noopener noreferrer">IARG ↗</a>
+                                        <a class="chip chip--teal" href="https://invite.illinois.edu/" target="_blank"
+                                            rel="noopener noreferrer">INVITE AI Institute ↗</a>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <!-- Window 3: linkedin_feed.app -->
+                            <section class="retro-window col-span-7" data-draggable="true" aria-label="LinkedIn Feed">
+                                <div class="window-titlebar window-titlebar--teal">
+                                    <div class="window-titlebar-left">
+                                        <span class="window-title-text">linkedin_feed.app</span>
+                                    </div>
+                                    <div class="window-controls">
+                                        <button class="win-btn" type="button" data-win-action="minimize"
+                                            aria-expanded="true" aria-label="Minimize window">−</button>
+                                    </div>
+                                </div>
+                                <div class="window-body">
+                                    <div
+                                        style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px;">
+                                        <h2 style="margin: 0;">Recent LinkedIn Posts</h2>
+                                        <a class="btn-retro btn-retro--cream" href="#"
+                                            data-config-href="profiles.linkedinUrl" target="_blank"
+                                            rel="noopener noreferrer">Follow on LinkedIn ↗</a>
+                                    </div>
+                                    <div id="linkedin-feed-container" class="feed-stack">
+                                        <p class="mono-note">Loading LinkedIn posts...</p>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <!-- Window 4: stickers_and_links.exe (Hand-drawn art dropzone + Quick Links) -->
+                            <section class="retro-window col-span-5" data-draggable="true"
+                                aria-label="Quick Links and Sticker Pinboard">
+                                <div class="window-titlebar window-titlebar--butter">
+                                    <div class="window-titlebar-left">
+                                        <span class="window-title-text">pinboard_and_art.exe</span>
+                                    </div>
+                                    <div class="window-controls">
+                                        <button class="win-btn" type="button" data-win-action="minimize"
+                                            aria-expanded="true" aria-label="Minimize window">−</button>
+                                    </div>
+                                </div>
+                                <div class="window-body stack-sm">
+                                    <h3 style="margin-bottom: 4px;">Hand-Drawn Sticker Corner</h3>
+                                    <div class="art-slot" data-art-slot>
+                                        <img src="images/stickers/desk-doodle.png"
+                                            alt="Toni's custom desktop illustration" hidden>
+                                        <div class="art-slot-placeholder">
+                                            <strong>Custom Art Slot (No AI Art)</strong><br>
+                                            Drop your own drawing or pixel icon at<br>
+                                            <code>images/stickers/desk-doodle.png</code>
+                                        </div>
+                                    </div>
+
+                                    <h3 style="margin-top: 16px; margin-bottom: 6px;">Quick Portals</h3>
+                                    <div class="chip-list">
+                                        <a class="btn-retro" href="research.html">Publications</a>
+                                        <a class="btn-retro btn-retro--cream" href="personal.html">Personal</a>
+                                        <!-- Hidden until ready to publish:
+                                        <a class="btn-retro btn-retro--cream" href="blog.html">Blog &amp; Substack</a>
+                                        <a class="btn-retro btn-retro--teal" href="#" data-config-href="profiles.substackUrl" target="_blank" rel="noopener noreferrer">Substack ↗</a>
+                                        -->
+                                        <a class="btn-retro btn-retro--teal" href="contact.html">Say Hello</a>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Footer Taskbar -->
+            <footer class="os-footer">
+                <span>© 2026 Toni Earle-Randell • Hand-crafted retro web (zero AI-generated art)</span>
+                <div class="footer-links">
+                    <a href="#" data-config-href="profiles.googleScholarUrl" target="_blank"
+                        rel="noopener noreferrer">Google Scholar</a>
+                    <a href="#" data-config-href="profiles.linkedinUrl" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                    <!-- Hidden until ready to publish: <a href="#" data-config-href="profiles.substackUrl" target="_blank" rel="noopener noreferrer">Substack</a> -->
+                    <a href="#" data-config-href="profiles.githubUrl" target="_blank"
+                        rel="noopener noreferrer">GitHub</a>
+                </div>
+            </footer>
         </div>
-    </header>
+    </div>
 
-    <main>
-        <section id="hero" class="container">
-            <img src="images/toniheadshot.jpeg" alt="A professional photo of Your Name" class="profile-pic">
-            <div>
-                <h2>Who am I?</h2>
-                <p class="tagline">Educational Technology Enthusiast</p>
-                <p>Welcome to my academic Portfolio! I'm a PhD student at the University of Florida, researching how to support Collaborative Learning with K-12 students using Pedgagogical Agents. Here you'll find updates on my work, publications, and a little about what I enjoy outside of academia.</p>
-            </div>
-        </section>
-
-        <section id="updates" class="container">
-            <h2><i class="fas fa-bullhorn"></i> Recent Updates</h2>
-            <div class="update-item">
-                <h3>New Publication Accepted!</h3>
-                <p class="date">April, 2025</p>
-                <p>"How Virtual Agents Can Shape Human-Human Collaboration: A Systematic Review" has been accepted for publication at <em>Artificial Intelligence in Education</em>. Stay tuned for the link!</p>
-            </div>
-            <div class="update-item">
-                <h3>Conference Presentation</h3>
-                <p class="date">September 15, 2023</p>
-                <p>Presented my work on "Topic of Presentation" at the International Conference of Importance.</p>
-            </div>
-            <!-- Add more updates here -->
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>© 2023 Toni Earle-Randell. All rights reserved.</p>
-            <div class="social-links">
-                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="#" aria-label="ResearchGate"><i class="fab fa-researchgate"></i></a>
-                <a href="#" aria-label="Twitter (X)"><i class="fab fa-twitter"></i></a>
-            </div>
-        </div>
-    </footer>
+    <script src="js/app.js"></script>
 </body>
+
 </html>

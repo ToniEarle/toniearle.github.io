@@ -1,0 +1,5 @@
+{
+  "_comment": "Add manual papers, PDF links, or overrides here. sync_feeds.py merges these with auto-fetched publications by title.",
+  "overrides": [],
+  "pinned": []
+}

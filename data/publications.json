@@ -1,0 +1,226 @@
+{
+  "lastSynced": "2026-12-15",
+  "source": "Google Scholar + OpenAlex",
+  "metrics": {
+    "totalPublications": 12,
+    "totalCitations": 73,
+    "hIndex": 5
+  },
+  "publications": [
+    {
+      "id": "gs-examining-students-code-comprehension-with-llms-",
+      "title": "Examining Students' Code Comprehension with LLMs in Block-and Text-Based Programming",
+      "authors": "Shan Zhang, Toni V. Earle-Randell, Priyadharshini Ganapathy Prasad, Zifeng Liu, Yang Shi, Suma Bhat, Maya Israel, Anthony F. Botelho",
+      "year": 2026,
+      "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+      "type": "Publication",
+      "citations": 2,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:W7OEmFMy1HYC",
+      "doiUrl": "https://doi.org/10.1145/3770761.3777328",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3770761.3777328",
+      "abstract": "Understanding how students reason about code is essential for providing tailored scaffolding in computer science (CS) education. Prior work has used think-aloud protocols with the Structure of the Observed Learning Outcomes (SOLO) taxonomy to examine students' code comprehension and programming levels. However, analyzing such data is labor-intensive and requires expert judgment. Recent advances in large language models (LLMs) offer a promising avenue for scaling this analysis, though their reliability for fine-grained coding remains uncertain. To address this gap, our study investigates the extent to which GPT-5 and 4o can classify SOLO levels and identify code-comprehension strategies from think-aloud transcripts of 27 high-school students working on block-based and text-based tasks. Results show modest alignment with human ratings for SOLO, with one-shot prompting improving agreement over zero-shot, though distinctions between adjacent lower levels (e.g., Prestructural 1 vs. 2) remained difficult. Strategy detection demonstrated stronger performance, achieving accuracies of 75–77% (block) and 62–67% (text), particularly for surface-visible strategies such as 'walkthroughs', 'control-structure identification', and 'pattern recognition', but weaker for less frequent, abstract, meta-cognitive strategies such as 'strategizing' (planning an approach) or 'thoroughness' (systematically checking work). These findings highlight both the potential and the limitations of using GPT-5 and 4o to analyze think-aloud data. While this work represents an initial step, with plans to examine more models, our preliminary results indicate that a human-in-the-loop approach is essential to ensure reliability and interpretive depth. Future work will extend this evaluation to other LLMs to better understand their role in supporting instructional decision-making.",
+      "tags": [
+        "Comprehension",
+        "Computer science",
+        "Coding (social sciences)",
+        "Reliability (semiconductor)"
+      ]
+    },
+    {
+      "id": "gs-benefits-and-drawbacks-of-sharing-heart-rate-dat",
+      "title": "Benefits and Drawbacks of Sharing Heart Rate Data during Collaborative Exercise: A Qualitative Study",
+      "authors": "Wesly S. Menard, Kevin Childs, Oluwatomisin Obajemu, Toni V. Earle-Randell, Kristy Elizabeth Boyer",
+      "type": "Publication",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:Tyk-4Ss8FVUC",
+      "year": 2026,
+      "venue": "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+      "doiUrl": "https://doi.org/10.1007/978-3-032-27582-0_27",
+      "tags": [
+        "Qualitative research",
+        "Computer science",
+        "Knowledge management",
+        "Process management"
+      ]
+    },
+    {
+      "id": "gs-a-near-peer-reflective-agent-for-k-12-collaborat",
+      "title": "A Near-Peer Reflective Agent for K-12 Collaborative Problem-Solving",
+      "authors": "Toni V. Earle-Randell",
+      "year": 2026,
+      "venue": "International Conference on Artificial Intelligence in Education, 396-401, 2026",
+      "type": "Publication",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:eQOLeE2rZwMC",
+      "doiUrl": "https://doi.org/10.1007/978-3-032-29794-5_61",
+      "tags": [
+        "Reflection (computer programming)",
+        "Experiential learning",
+        "Computer science",
+        "Collaborative learning"
+      ]
+    },
+    {
+      "id": "gs-investigating-high-school-students-code-comprehe",
+      "title": "Investigating High School Students' Code Comprehension and Strategy Use Across Block-Based and Text-Based Programming",
+      "authors": "Shan Zhang, Priyadharshini Ganapathy Prasad, Toni V. Earle-Randell, Yang Shi, Suma Bhat, Maya Israel",
+      "year": 2026,
+      "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+      "type": "Publication",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:Y0pCki6q_DkC",
+      "doiUrl": "https://doi.org/10.1145/3770761.3777331",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3770761.3777331",
+      "abstract": "Understanding how students comprehend code is essential for designing effective instructional support in computer science (CS). While prior studies have often relied on written responses, few have examined students' reasoning processes through think-aloud data. In this study, we analyzed the verbal reasoning of 27 high school students as they completed block-based and text-based code comprehension tasks targeting loops and conditional statements. Using an adapted SOLO taxonomy framework, we found that most students were classified at lower levels, with performance declining as they transitioned from block-based to text-based code. Students' strategy use, informed by prior work on code comprehension, showed that walkthroughs and identifying program structures were the most common approaches. Text-based tasks more often led students to use pattern-recognition strategies, such as interpreting operators or identifying numerical patterns, whereas block-based tasks occasionally prompted them to articulate broader problem-solving approaches. Overall, these findings demonstrate the value of applying the SOLO taxonomy to evaluate students' programming levels and highlight how programming modality impacts both the depth of understanding and the strategies students employ during code comprehension.",
+      "tags": [
+        "Comprehension",
+        "Program comprehension",
+        "Computer science",
+        "Taxonomy (biology)"
+      ]
+    },
+    {
+      "id": "gs-designing-for-collaboration-an-engineering-noteb",
+      "title": "Designing for Collaboration: An Engineering Notebook to Scaffold Collaborative Problem-Solving in Middle School Robotics",
+      "authors": "Toni V. Earle-Randell, Chris Palaguachi, Joanne R. Barrett, Jennie Lee, Jina Kang, Maya Israel, Emmanuel Dorley, Kristy Elizabeth Boyer, H. Chad Lane",
+      "year": 2026,
+      "venue": "🏅 Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference",
+      "type": "Publication",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:YsMSGLbcyi4C",
+      "doiUrl": "https://doi.org/10.22318/cscl2026.947792",
+      "pdfUrl": "https://repository.isls.org/bitstream/1/12515/1/CSCL2026_494-498.pdf",
+      "abstract": "Engineering notebooks are pervasive in K-12 robotics as a record of work throughout the competitive season. While these team notebooks are designed to document the engineering design process and students’ learning, they have the potential to foster effective collaboration, with students working together rather than in parallel. Capitalizing on this potential, we introduce a new type of robotics (VEX IQ) engineering notebook designed to facilitate collaborative learning for middle schoolers. By integrating pair programming, the Engineering Design Process, and structured prompts for team and code reflection, our notebook serves as an intervention that transforms documentation practice, scaffolds collaborative problem-solving, and makes collaboration a central tenet of the engineering experience.",
+      "tags": [
+        "Engineering",
+        "Robotics",
+        "Scaffold",
+        "Artificial intelligence"
+      ]
+    },
+    {
+      "id": "gs-how-virtual-agents-can-shape-human-human-collabo",
+      "title": "How virtual agents can shape human-human collaboration: a systematic review",
+      "authors": "Toni V. Earle-Randell, Shan Zhang, Noah L. Schroeder, Kristy Elizabeth Boyer, Emmanuel Dorley",
+      "year": 2025,
+      "venue": "International Conference on Artificial Intelligence in Education, 468-486, 2025",
+      "type": "Publication",
+      "citations": 5,
+      "doiUrl": "https://doi.org/10.1007/978-3-031-98420-4_33",
+      "pdfUrl": "",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:zYLM7Y9cAGgC",
+      "abstract": "While prior reviews have extensively examined how virtual agents support individual learners, this systematic review investigates how virtual agents facilitate and shape collaboration between two or more human learners across 55 empirical studies, analyzing collaboration frameworks and agent behaviors.",
+      "bibtex": "@inproceedings{earlerandell2025virtual,\n  title={How Virtual Agents Can Shape Human-Human Collaboration: A Systematic Review},\n  author={Earle-Randell, Toni V. and Zhang, Shan and Schroeder, Noah and Boyer, Kristy E. and Dorley, Emmanuel},\n  booktitle={Artificial Intelligence in Education (AIED)},\n  year={2025}\n}",
+      "tags": [
+        "Computer science",
+        "Virtual actor",
+        "Human–computer interaction",
+        "Computer graphics (images)"
+      ]
+    },
+    {
+      "id": "gs-engaging-with-natural-language-processing-an-exp",
+      "title": "Engaging with Natural Language Processing: An Exploratory Study across Multiple Middle School Grades",
+      "authors": "Srijita Chakraburty, Daria Smyslova, Cindy E. Hmelo‐Silver, Krista D. Glazewski, Oluwatomisin Obajemu, Christine Fry Wise, Toni V. Earle-Randell, Tom McKlin, Kristy Elizabeth Boyer",
+      "year": 2025,
+      "venue": "Proceedings of the International Conference of the Learning Sciences",
+      "type": "Publication",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:IjCSPb-OGe4C",
+      "doiUrl": "https://doi.org/10.22318/icls2025.108028",
+      "pdfUrl": "https://repository.isls.org//bitstream/1/11276/1/ICLS2025_1369-1373.pdf",
+      "abstract": "This study examines how an NLP-focused AI curriculum was adapted for 5th and 8th graders with different prior experiences. Classroom video analysis revealed that the 5th-grade teacher used structured, hands-on activities, while the 8th-grade teacher fostered autonomous, peer-supported exploration. Both groups showed significant learning gains. Using activity system analysis, we explored how tools, guidance, and collaboration shaped curriculum enactment within students’ Zone of Proximal Development (ZPD). Findings underscore the need for flexible AI curricula, showing that scaffolding and inquiry-driven methods effectively engage students across grade levels.",
+      "tags": [
+        "Computer science",
+        "Exploratory research",
+        "Natural (archaeology)",
+        "Mathematics education"
+      ]
+    },
+    {
+      "id": "gs-integrating-natural-language-processing-in-middl",
+      "title": "Integrating natural language processing in middle school science classrooms: An experience report",
+      "authors": "Gloria Ashiya Katuka, Srijita Chakraburty, Hyejeong Lee, Sunny Dhama, Toni V. Earle-Randell, Mehmet Celepkolu, Kristy Elizabeth Boyer, Krista D. Glazewski, Cindy E. Hmelo‐Silver, Tom McKlin",
+      "year": 2024,
+      "venue": "🏆 ACM Technical Symposium on Computer Science Education (SIGCSE)",
+      "type": "Publication",
+      "citations": 28,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:d1gkVwhDpl0C",
+      "doiUrl": "https://doi.org/10.1145/3626252.3630881",
+      "abstract": "With the increasing prevalence of large language models (LLMs) such as ChatGPT, there is a growing need to integrate natural language processing (NLP) into K-12 education to better prepare young learners for the future AI landscape. NLP, a sub-field of AI that serves as the foundation of LLMs and many advanced AI applications, holds the potential to enrich learning in core subjects in K-12 classrooms. In this experience report, we present our efforts to integrate NLP into science classrooms with 98 middle school students across two US states, aiming to increase students' experience and engagement with NLP models through textual data analyses and visualizations. We designed learning activities, developed an NLP-based interactive visualization platform, and facilitated classroom learning in close collaboration with middle school science teachers. This experience report aims to contribute to the growing body of work on integrating NLP into K-12 education by providing insights and practical guidelines for practitioners, researchers, and curriculum designers.",
+      "tags": [
+        "Curriculum",
+        "Computer science",
+        "Artificial intelligence",
+        "Visualization"
+      ]
+    },
+    {
+      "id": "gs-the-impact-of-near-peer-virtual-agents-on-comput",
+      "title": "The impact of near-peer virtual agents on computer science attitudes and collaborative dialogue",
+      "authors": "Toni V. Earle-Randell, Joseph B. Wiggins, Yingbo Ma, Mehmet Celepkolu, Dolly Bounajim, Zhikai Gao, Julianna Martinez Ruiz, Kristy Elizabeth Boyer, Maya Israel, Collin F. Lynch, Eric Wiebe",
+      "year": 2024,
+      "venue": "International Journal of Child-Computer Interaction 40, 100646, 2024",
+      "type": "Publication",
+      "citations": 11,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:2osOgNQ5qMEC",
+      "doiUrl": "https://doi.org/10.1016/j.ijcci.2024.100646",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/am/pii/S221286892400014X",
+      "tags": [
+        "Collaborative learning",
+        "Situated",
+        "Coding (social sciences)",
+        "Psychology"
+      ]
+    },
+    {
+      "id": "gs-predicting-and-analyzing-students-higher-order-q",
+      "title": "Predicting and Analyzing Students’ Higher-Order Questions in Collaborative Problem-Solving",
+      "authors": "Shan ZHANG, Toni V. Earle-Randell, Qian SHEN, Anthony F. Botelho, Maya Israel, Kristy Elizabeth Boyer, Collin F. Lynch, Eric Wiebe",
+      "year": 2024,
+      "venue": "🏅International Conference on Computers in Education, 2024",
+      "type": "Publication",
+      "citations": 5,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:UeHWp8X0CEIC",
+      "doiUrl": "https://doi.org/10.58459/icce.2024.4807",
+      "pdfUrl": "https://library.apsce.net/index.php/ICCE/article/download/4807/4742",
+      "abstract": "Question-asking is a crucial learning and teaching approach. It reveals different levels of students' understanding, application, and potential misconceptions. Previous studies have categorized question types into higher and lower orders, finding positive and significant associations between higher-order questions and students' critical thinking ability and their learning outcomes in different learning contexts. However, the diversity of higher-order questions, especially in collaborative learning environments. has left open the question of how they may be different from other types of dialogue that emerge from students' conversations, To address these questions, our study utilized natural language processing techniques to build a model and investigate the characteristics of students' higher-order questions. We interpreted these questions using Bloom's taxonomy, and our results reveal three types of higher-order questions during collaborative problem-solving. Students often use \"Why\", \"How\" and \"What If' questions to I) understand the reason and thought process behind their partners' actions: 2) explore and analyze the project by pinpointing the problem: and 3) propose and evaluate ideas or alternative solutions. In addition. we found dialogue labeled 'Social'. 'Question - other', 'Directed at Agent', and 'Confusion/Help Seeking' shows similar underlying patterns to higher-order questions, Our findings provide insight into the different scenarios driving students' higher-order questions and inform the design of adaptive systems to deliver personalized feedback based on students' questions.",
+      "tags": [
+        "Order (exchange)",
+        "Mathematics education",
+        "Computer science",
+        "Management science"
+      ]
+    },
+    {
+      "id": "gs-confusion-conflict-consensus-modeling-dialogue-p",
+      "title": "Confusion, conflict, consensus: Modeling dialogue processes during collaborative learning with hidden markov models",
+      "authors": "Toni V. Earle-Randell, Joseph B. Wiggins, Julianna Martinez Ruiz, Mehmet Celepkolu, Kristy Elizabeth Boyer, Collin F. Lynch, Maya Israel, Eric Wiebe",
+      "year": 2023,
+      "venue": "🏆International Conference on Artificial Intelligence in Education, 615-626, 2023",
+      "type": "Publication",
+      "citations": 16,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:u-x6o8ySG0sC",
+      "doiUrl": "https://doi.org/10.1007/978-3-031-36272-9_50",
+      "tags": [
+        "Confusion",
+        "Computer science",
+        "Collaborative learning",
+        "Directive"
+      ]
+    },
+    {
+      "id": "gs-building-the-dream-team-children-s-reactions-to-",
+      "title": "Building the dream team: children's reactions to virtual agents that model collaborative talk",
+      "authors": "Joseph B. Wiggins, Toni V. Earle-Randell, Dolly Bounajim, Yingbo Ma, Julianna Martinez Ruiz, Ruohan Liu, Mehmet Celepkolu, Maya Israel, Eric Wiebe, Collin F. Lynch, Kristy Elizabeth Boyer",
+      "year": 2022,
+      "venue": "🏅 ACM International Conference on Intelligent Virtual Agents (IVA)",
+      "type": "Publication",
+      "citations": 5,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:u5HHmVD_uO8C",
+      "doiUrl": "https://doi.org/10.1145/3514197.3549683",
+      "abstract": "Intelligent virtual agents have tremendous potential for facilitating collaborative learning by modeling and reinforcing desirable collaborative practices. Despite recent work in this area, the extent to which intelligent virtual agents can facilitate improvements in the collaborative behavior of children is largely unknown. This study employed a wizard-of-oz study design and investigated elementary children's collaborative behavior after interacting with virtual agents. These agents model exploratory talk for upper elementary school dyads, such as asking higher-order questions and listening to their partners. The findings uncover associations between elementary learner dyads' positive changes in collaboration after agent interventions, the dyads' affective reactions to interventions, and their attentiveness to the agents. Our results also reveal associations between positive changes in collaboration and the timing of interventions: for example, earlier interventions had a higher occurrence of positive changes, and positive changes in collaboration typically happened within five seconds of interventions. The results suggest ways in which intelligent virtual agents may be used to promote effective collaborative learning practices for children.",
+      "tags": [
+        "Wizard of oz",
+        "Psychological intervention",
+        "Active listening",
+        "Collaborative learning"
+      ]
+    }
+  ]
+}

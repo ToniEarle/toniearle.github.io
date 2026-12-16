@@ -1,40 +1,212 @@
-<!-- (Copy header and footer from index.html) -->
-<main>
-    <section id="about-me-fun" class="container">
-        <h2><i class="fas fa-grin-beam"></i> A Little More About Me</h2>
-        <p>When I'm not buried in research or teaching, I love to [mention a hobby or two]. This page is a space for me to share some of my non-academic pursuits and things that bring me joy!</p>
-    </section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toni Earle-Randell | Personal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="os-shell">
+        <div class="browser-frame">
+            <header class="browser-topbar">
+                <div class="window-dots" aria-hidden="true">
+                    <span class="dot dot--lime"></span>
+                    <span class="dot dot--cream"></span>
+                    <span class="dot dot--teal"></span>
+                </div>
+                <a class="os-brand" href="index.html">TONI_OS // v2.6</a>
+                <div class="os-status">
+                    <span class="os-status-pill">
+                        <span class="status-led" aria-hidden="true"></span>
+                        <span id="os-clock">Gainesville, FL</span>
+                    </span>
+                </div>
+            </header>
 
-    <section id="hobbies" class="container">
-        <h3><i class="fas fa-seedling"></i> My Hobbies</h3>
-        <div class="hobby-grid">
-            <div class="hobby-card">
-                <img src="images/hobby-gardening.jpg" alt="A picture of my garden">
-                <h4>Gardening</h4>
-                <p>I find peace and inspiration in tending to my small vegetable and flower garden. There's nothing like fresh herbs for cooking!</p>
-            </div>
-            <div class="hobby-card">
-                <img src="images/hobby-hiking.jpg" alt="Me hiking on a trail">
-                <h4>Hiking</h4>
-                <p>Exploring nature trails helps me clear my head and come up with new ideas. Plus, the views are always worth the climb.</p>
-            </div>
-            <div class="hobby-card">
-                <img src="images/pet-photo.jpg" alt="My cute pet, [Pet's Name]">
-                <h4>My Furry Co-worker</h4>
-                <p>Meet [Pet's Name], my adorable [type of pet] who often supervises my writing sessions (mostly by sleeping on my notes).</p>
-            </div>
-            <!-- Add more hobbies/interests -->
-        </div>
-    </section>
+            <nav class="browser-tabs-bar" aria-label="Main navigation">
+                <ul class="nav-tabs">
+                    <li><a class="nav-tab" href="index.html">Home</a></li>
+                    <li><a class="nav-tab" href="research.html">Research</a></li>
+                    <!-- Hidden until ready to publish: <li><a class="nav-tab" href="blog.html">Writing &amp; Substack</a></li> -->
+                    <li><a class="nav-tab is-active" href="personal.html">Personal</a></li>
+                    <li><a class="nav-tab" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
 
-    <section id="travel" class="container">
-        <h3><i class="fas fa-plane-departure"></i> Favorite Travels</h3>
-        <p>I love exploring new places. Here are a few snaps from some memorable trips.</p>
-        <div class="gallery">
-            <img src="images/travel1.jpg" alt="Description of travel photo 1">
-            <img src="images/travel2.jpg" alt="Description of travel photo 2">
-            <img src="images/travel3.jpg" alt="Description of travel photo 3">
+            <div class="address-bar-row">
+                <div class="address-input">
+                    <span>https://</span><strong>toniearle.github.io</strong><span>/personal.html</span>
+                </div>
+            </div>
+
+            <main class="desktop-surface">
+                <div class="desktop-workspace">
+                    <aside class="desktop-dock" aria-label="Desktop shortcuts">
+                        <a class="dock-item" href="index.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="13" rx="2"/>
+                                    <path d="M8 21h8M12 17v4"/>
+                                </svg>
+                            </span>
+                            <span class="dock-label">desktop</span>
+                        </a>
+                        <a class="dock-item" href="research.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                                </svg>
+                            </span>
+                            <span class="dock-label">papers</span>
+                        </a>
+                        <!-- Hidden until ready to publish:
+                        <a class="dock-item" href="blog.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 20h9"/>
+                                    <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+                                </svg>
+                            </span>
+                            <span class="dock-label">notes</span>
+                        </a>
+                        -->
+                        <a class="dock-item is-active" href="personal.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+                                </svg>
+                            </span>
+                            <span class="dock-label">personal</span>
+                        </a>
+                        <a class="dock-item" href="contact.html">
+                            <span class="dock-icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                    <path d="m3 7 9 6 9-6"/>
+                                </svg>
+                            </span>
+                            <span class="dock-label">mail</span>
+                        </a>
+                    </aside>
+
+                    <div class="window-grid">
+                        <!-- Intro Banner -->
+                        <section class="retro-window col-span-12">
+                            <div class="window-titlebar window-titlebar--butter">
+                                <div class="window-titlebar-left">
+                                    <span class="window-title-text">OFF_THE_CLOCK.DIR</span>
+                                </div>
+                            </div>
+                            <div class="window-body window-body--flush">
+                                <div class="hero-gradient-panel hero-gradient-panel--teal" style="grid-template-columns: 1fr;">
+                                    <div class="hero-copy">
+                                        <span class="hero-kicker">Hobbies • Sketchbook • Travels</span>
+                                        <h1 class="hero-title">Outside the Lab</h1>
+                                        <p class="hero-subtitle">
+                                            A whimsical scrapbook of things that bring me joy—sketching, gardening, hiking, and exploring new places.
+                                            All artwork slots below are reserved for my own drawings and photos (no AI-generated images).
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Hobbies Folder Window -->
+                        <section class="retro-window col-span-12">
+                            <div class="window-titlebar">
+                                <div class="window-titlebar-left">
+                                    <span class="window-title-text">C:\TONI\hobbies_and_art\</span>
+                                </div>
+                            </div>
+                            <div class="window-body">
+                                <div class="scrapbook-grid">
+                                    <article class="polaroid-card stack-sm">
+                                        <div class="art-slot" data-art-slot>
+                                            <img src="images/personal/hobby-gardening.jpg" alt="Gardening snapshot" hidden>
+                                            <div class="art-slot-placeholder">
+                                                Drop photo or doodle at<br><code>images/personal/hobby-gardening.jpg</code>
+                                            </div>
+                                        </div>
+                                        <h3>Gardening</h3>
+                                        <p class="muted" style="margin: 0;">Tending to herbs, vegetables, and sunny balcony pots between writing sprints.</p>
+                                    </article>
+
+                                    <article class="polaroid-card stack-sm">
+                                        <div class="art-slot" data-art-slot>
+                                            <img src="images/personal/hobby-hiking.jpg" alt="Hiking snapshot" hidden>
+                                            <div class="art-slot-placeholder">
+                                                Drop photo or doodle at<br><code>images/personal/hobby-hiking.jpg</code>
+                                            </div>
+                                        </div>
+                                        <h3>Trails &amp; Nature</h3>
+                                        <p class="muted" style="margin: 0;">Clearing my head on Florida trails and collecting textures and color palettes from outdoors.</p>
+                                    </article>
+
+                                    <article class="polaroid-card stack-sm">
+                                        <div class="art-slot" data-art-slot>
+                                            <img src="images/personal/hobby-sketchbook.jpg" alt="Sketchbook or pixel art" hidden>
+                                            <div class="art-slot-placeholder">
+                                                Drop hand-drawn art at<br><code>images/personal/hobby-sketchbook.jpg</code>
+                                            </div>
+                                        </div>
+                                        <h3>Sketching &amp; Retro Crafts</h3>
+                                        <p class="muted" style="margin: 0;">Doodles, stickers, and playful analog/digital crafts made completely by hand.</p>
+                                    </article>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Travel Gallery Window -->
+                        <section class="retro-window col-span-12">
+                            <div class="window-titlebar window-titlebar--moss">
+                                <div class="window-titlebar-left">
+                                    <span class="window-title-text">travel_photos.exe</span>
+                                </div>
+                            </div>
+                            <div class="window-body">
+                                <div class="scrapbook-grid">
+                                    <div class="art-slot" data-art-slot>
+                                        <img src="images/personal/travel-1.jpg" alt="Travel memory 1" hidden>
+                                        <div class="art-slot-placeholder">
+                                            Travel Snap #1<br><code>images/personal/travel-1.jpg</code>
+                                        </div>
+                                    </div>
+                                    <div class="art-slot" data-art-slot>
+                                        <img src="images/personal/travel-2.jpg" alt="Travel memory 2" hidden>
+                                        <div class="art-slot-placeholder">
+                                            Travel Snap #2<br><code>images/personal/travel-2.jpg</code>
+                                        </div>
+                                    </div>
+                                    <div class="art-slot" data-art-slot>
+                                        <img src="images/personal/travel-3.jpg" alt="Travel memory 3" hidden>
+                                        <div class="art-slot-placeholder">
+                                            Travel Snap #3<br><code>images/personal/travel-3.jpg</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="os-footer">
+                <span>All visual assets reserved for Toni's own photography and hand-drawn art</span>
+                <div class="footer-links">
+                    <a href="index.html">Desktop</a>
+                    <a href="research.html">Research</a>
+                    <!-- Hidden until ready to publish: <a href="blog.html">Writing</a> -->
+                    <a href="contact.html">Contact</a>
+                </div>
+            </footer>
         </div>
-    </section>
-</main>
-<!-- (Copy footer from index.html) -->
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

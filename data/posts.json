@@ -1,0 +1,18 @@
+{
+  "lastUpdated": "2026-12-15",
+  "posts": [
+    {
+      "slug": "welcome-to-my-digital-desk",
+      "title": "Welcome to My Retro Digital Desk",
+      "date": "2026-12-15",
+      "readingTime": "1 min read",
+      "tags": [
+        "Meta",
+        "EdTech",
+        "Design"
+      ],
+      "excerpt": "Why I built a chartreuse-splashed, retro OS corner of the internet to house my research, Substack dispatches, and creative side projects.",
+      "file": "posts/welcome-to-my-digital-desk.md"
+    }
+  ]
+}

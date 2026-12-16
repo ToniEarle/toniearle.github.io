@@ -1,0 +1,38 @@
+{
+  "siteTitle": "Toni Earle-Randell",
+  "tagline": "Collaborative Problem-Solving | Conversational Agents | AI in Education",
+  "role": "PhD Candidate in Human-Centered Computing",
+  "institution": "University of Florida",
+  "location": "Gainesville, FL",
+  "labs": [
+    {
+      "name": "LearnDialogue Lab",
+      "url": "https://www.learndialogue.org/"
+    },
+    {
+      "name": "Intelligent Agent Research Group (IARG)",
+      "url": "https://iarg.cise.ufl.edu/"
+    },
+    {
+      "name": "INVITE AI Institute",
+      "url": "https://invite.illinois.edu/"
+    }
+  ],
+  "profiles": {
+    "googleScholarId": "Lyj-k7oAAAAJ",
+    "googleScholarUrl": "https://scholar.google.com/citations?user=Lyj-k7oAAAAJ&hl=en",
+    "openAlexAuthorId": "A5053899474",
+    "semanticScholarId": "",
+    "authorSearchName": "Toni V. Earle-Randell",
+    "linkedinUrl": "https://www.linkedin.com/in/toni-e-r",
+    "substackUrl": "https://YOUR_SUBSTACK.substack.com",
+    "githubUrl": "https://github.com/toniearle",
+    "orcidUrl": "https://orcid.org/0000-0002-1660-9481",
+    "email": "tearlerandell@ufl.edu"
+  },
+  "nowStatus": {
+    "focus": "Designing pedagogical agents for K-12 collaborative learning",
+    "reading": "Literature on academically productive talk & multi-party dialogue",
+    "listening": "Lo-fi focus beats & 90s throwbacks"
+  }
+}
