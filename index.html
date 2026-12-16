@@ -25,7 +25,7 @@
                     <span class="dot dot--cream"></span>
                     <span class="dot dot--teal"></span>
                 </div>
-                <a class="os-brand" href="index.html">TONI_OS // v2.6</a>
+                <a class="os-brand" href="index.html">TONI_EARLE-RANDELL</a>
                 <div class="os-status">
                     <span class="os-status-pill">
                         <span class="status-led" aria-hidden="true"></span>
@@ -48,7 +48,7 @@
             <!-- Address Bar + Layout Reset -->
             <div class="address-bar-row">
                 <div class="address-input" aria-label="Page address">
-                    <span>https://</span><strong>toniearle.github.io</strong><span>/desktop</span>
+                    <span>https://</span><strong>toniearle.github.io</strong><span>/home</span>
                 </div>
                 <button id="reset-layout-btn" class="layout-reset-btn" type="button"
                     title="Snap draggable windows back into grid">
@@ -120,7 +120,7 @@
                         <section class="retro-window hero-banner-window" aria-label="Introduction">
                             <div class="window-titlebar window-titlebar--teal">
                                 <div class="window-titlebar-left">
-                                    <span class="window-title-text">WELCOME.EXE — TONI EARLE-RANDELL</span>
+                                    <span class="window-title-text">WELCOME.EXE </span>
                                 </div>
                                 <div class="window-controls">
                                     <button class="win-btn" type="button" data-win-action="minimize"
@@ -156,160 +156,148 @@
                             </div>
                         </section>
 
-                        <!-- Draggable Window Collage Grid -->
-                        <div class="window-grid">
-                            <!-- Window 1: who-am-i.txt -->
-                            <section class="retro-window col-span-7" data-draggable="true"
-                                aria-label="About and Research Focus">
-                                <div class="window-titlebar">
-                                    <div class="window-titlebar-left">
-                                        <span class="window-title-text">who-am-i.txt (drag me)</span>
-                                    </div>
-                                    <div class="window-controls">
-                                        <button class="win-btn" type="button" data-win-action="minimize"
-                                            aria-expanded="true" aria-label="Minimize window">−</button>
-                                    </div>
-                                </div>
-                                <div class="window-body">
-                                    <h2 style="margin-bottom: 8px;">Research &amp; Digital Desk</h2>
-                                    <p style="margin-top: 0;">
-                                        My work sits at the intersection of <strong>Human-Centered Computing</strong>,
-                                        <strong>Computer Science Education</strong>, and <strong>Artificial Intelligence
-                                            in Education</strong>.
-                                        I investigate how virtual agents can scaffold group dialogue, nurture productive
-                                        collaboration, and help K-12 learners feel heard while solving complex problems
-                                        together.
-                                    </p>
-
-                                    <!-- Retro Storage/Allocation Meter -->
-                                    <div class="meter-box">
-                                        <div class="meter-header">
-                                            <span>TONI_HD // RESEARCH FOCUS</span>
-                                            <span>100% CURIOUS</span>
+                        <!-- Draggable Window Collage Columns -->
+                        <div class="window-columns">
+                            <!-- Left Column -->
+                            <div class="window-column">
+                                <!-- Window 1: who-am-i -->
+                                <section class="retro-window" data-draggable="true"
+                                    aria-label="About and Research Focus">
+                                    <div class="window-titlebar">
+                                        <div class="window-titlebar-left">
+                                            <span class="window-title-text">about-me.txt (drag me!)</span>
                                         </div>
-                                        <div class="meter-bar" role="img" aria-label="Research focus breakdown">
-                                            <span class="meter-seg-1" title="Collaborative Learning"></span>
-                                            <span class="meter-seg-2" title="Conversational Agents"></span>
-                                            <span class="meter-seg-3" title="K-12 CS Education"></span>
-                                            <span class="meter-seg-4" title="Creative Side Projects"></span>
-                                        </div>
-                                        <div class="meter-legend">
-                                            <span class="legend-item"><span class="legend-swatch"
-                                                    style="background: var(--chartreuse);"></span> Collaborative
-                                                Learning</span>
-                                            <span class="legend-item"><span class="legend-swatch"
-                                                    style="background: #8bb826;"></span> Pedagogical Agents</span>
-                                            <span class="legend-item"><span class="legend-swatch"
-                                                    style="background: var(--teal-deep);"></span> K-12 CS Ed</span>
-                                            <span class="legend-item"><span class="legend-swatch"
-                                                    style="background: #f2d149;"></span> Art &amp; Writing</span>
+                                        <div class="window-controls">
+                                            <button class="win-btn" type="button" data-win-action="minimize"
+                                                aria-expanded="true" aria-label="Minimize window">−</button>
                                         </div>
                                     </div>
-                                </div>
-                            </section>
+                                    <div class="window-body">
+                                        <h2 style="margin-bottom: 8px;">Welcome to my website!</h2>
+                                        <p style="margin: 0;">
+                                            My work sits at the intersection of <strong>Human-Centered
+                                                Computing</strong>,
+                                            <strong>Computer Science Education</strong>, and <strong>Artificial
+                                                Intelligence
+                                                in Education</strong>.
+                                            I investigate how virtual agents can scaffold group dialogue, nurture
+                                            productive
+                                            collaboration, and help K-12 learners feel heard while solving complex
+                                            problems
+                                            together.
+                                        </p>
+                                    </div>
+                                </section>
 
-                            <!-- Window 2: terminal.sh -->
-                            <section class="retro-window col-span-5" data-draggable="true"
-                                aria-label="Current Status Terminal">
-                                <div class="window-titlebar window-titlebar--moss">
-                                    <div class="window-titlebar-left">
-                                        <span class="window-title-text">status_terminal.sh</span>
-                                    </div>
-                                    <div class="window-controls">
-                                        <button class="win-btn" type="button" data-win-action="minimize"
-                                            aria-expanded="true" aria-label="Minimize window">−</button>
-                                    </div>
-                                </div>
-                                <div class="window-body">
-                                    <div class="terminal-block">
-                                        <div class="terminal-line"><span class="terminal-prompt">$</span> who-am-i</div>
-                                        <div class="terminal-line terminal-muted">toni-earle-randell @
-                                            university-of-florida</div>
-                                        <div class="terminal-line" style="margin-top: 8px;"><span
-                                                class="terminal-prompt">$</span> working on...</div>
-                                        <div class="terminal-line terminal-muted" data-config-text="nowStatus.focus">
-                                            Finishing my dissertation!</div>
-                                        <div class="terminal-line" style="margin-top: 8px;"><span
-                                                class="terminal-prompt">$</span> reading...</div>
-                                        <div class="terminal-line terminal-muted" data-config-text="nowStatus.reading">
-                                            Literature on socially shared regulation of learning...and Dungeon Crawler
-                                            Carl</div>
-                                        <div class="terminal-line" style="margin-top: 8px;"><span
-                                                class="terminal-prompt">$</span> my research labs</div>
-                                        <div class="terminal-line">LearnDialogue/ &nbsp; IARG/ &nbsp; INVITE-AI/</div>
-                                    </div>
-                                    <div class="chip-list" style="margin-top: 12px;">
-                                        <a class="chip chip--chartreuse" href="https://www.learndialogue.org/"
-                                            target="_blank" rel="noopener noreferrer">LearnDialogue Lab ↗</a>
-                                        <a class="chip chip--chartreuse" href="https://iarg.cise.ufl.edu/"
-                                            target="_blank" rel="noopener noreferrer">IARG ↗</a>
-                                        <a class="chip chip--teal" href="https://invite.illinois.edu/" target="_blank"
-                                            rel="noopener noreferrer">INVITE AI Institute ↗</a>
-                                    </div>
-                                </div>
-                            </section>
-
-                            <!-- Window 3: linkedin_feed.app -->
-                            <section class="retro-window col-span-7" data-draggable="true" aria-label="LinkedIn Feed">
-                                <div class="window-titlebar window-titlebar--teal">
-                                    <div class="window-titlebar-left">
-                                        <span class="window-title-text">linkedin_feed.app</span>
-                                    </div>
-                                    <div class="window-controls">
-                                        <button class="win-btn" type="button" data-win-action="minimize"
-                                            aria-expanded="true" aria-label="Minimize window">−</button>
-                                    </div>
-                                </div>
-                                <div class="window-body">
-                                    <div
-                                        style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px;">
-                                        <h2 style="margin: 0;">Recent LinkedIn Posts</h2>
-                                        <a class="btn-retro btn-retro--cream" href="#"
-                                            data-config-href="profiles.linkedinUrl" target="_blank"
-                                            rel="noopener noreferrer">Follow on LinkedIn ↗</a>
-                                    </div>
-                                    <div id="linkedin-feed-container" class="feed-stack">
-                                        <p class="mono-note">Loading LinkedIn posts...</p>
-                                    </div>
-                                </div>
-                            </section>
-
-                            <!-- Window 4: stickers_and_links.exe (Hand-drawn art dropzone + Quick Links) -->
-                            <section class="retro-window col-span-5" data-draggable="true"
-                                aria-label="Quick Links and Sticker Pinboard">
-                                <div class="window-titlebar window-titlebar--butter">
-                                    <div class="window-titlebar-left">
-                                        <span class="window-title-text">pinboard_and_art.exe</span>
-                                    </div>
-                                    <div class="window-controls">
-                                        <button class="win-btn" type="button" data-win-action="minimize"
-                                            aria-expanded="true" aria-label="Minimize window">−</button>
-                                    </div>
-                                </div>
-                                <div class="window-body stack-sm">
-                                    <h3 style="margin-bottom: 4px;">Hand-Drawn Sticker Corner</h3>
-                                    <div class="art-slot" data-art-slot>
-                                        <img src="images/stickers/desk-doodle.png"
-                                            alt="Toni's custom desktop illustration" hidden>
-                                        <div class="art-slot-placeholder">
-                                            <strong>Custom Art Slot (No AI Art)</strong><br>
-                                            Drop your own drawing or pixel icon at<br>
-                                            <code>images/stickers/desk-doodle.png</code>
+                                <!-- Window 3: linkedin_feed.app -->
+                                <section class="retro-window" data-draggable="true" aria-label="LinkedIn Feed">
+                                    <div class="window-titlebar window-titlebar--teal">
+                                        <div class="window-titlebar-left">
+                                            <span class="window-title-text">linkedin_feed.app</span>
+                                        </div>
+                                        <div class="window-controls">
+                                            <button class="win-btn" type="button" data-win-action="minimize"
+                                                aria-expanded="true" aria-label="Minimize window">−</button>
                                         </div>
                                     </div>
-
-                                    <h3 style="margin-top: 16px; margin-bottom: 6px;">Quick Portals</h3>
-                                    <div class="chip-list">
-                                        <a class="btn-retro" href="research.html">Publications</a>
-                                        <a class="btn-retro btn-retro--cream" href="personal.html">Personal</a>
-                                        <!-- Hidden until ready to publish:
-                                        <a class="btn-retro btn-retro--cream" href="blog.html">Blog &amp; Substack</a>
-                                        <a class="btn-retro btn-retro--teal" href="#" data-config-href="profiles.substackUrl" target="_blank" rel="noopener noreferrer">Substack ↗</a>
-                                        -->
-                                        <a class="btn-retro btn-retro--teal" href="contact.html">Say Hello</a>
+                                    <div class="window-body">
+                                        <div
+                                            style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px;">
+                                            <h2 style="margin: 0;">Recent LinkedIn Posts</h2>
+                                            <a class="btn-retro btn-retro--cream" href="#"
+                                                data-config-href="profiles.linkedinUrl" target="_blank"
+                                                rel="noopener noreferrer">Follow on LinkedIn ↗</a>
+                                        </div>
+                                        <div id="linkedin-feed-container" class="feed-stack">
+                                            <p class="mono-note">Loading LinkedIn posts...</p>
+                                        </div>
                                     </div>
-                                </div>
-                            </section>
+                                </section>
+                            </div>
+
+                            <!-- Right Column -->
+                            <div class="window-column">
+                                <!-- Window 2: terminal.sh -->
+                                <section class="retro-window" data-draggable="true"
+                                    aria-label="Current Status Terminal">
+                                    <div class="window-titlebar window-titlebar--moss">
+                                        <div class="window-titlebar-left">
+                                            <span class="window-title-text">status_terminal.sh</span>
+                                        </div>
+                                        <div class="window-controls">
+                                            <button class="win-btn" type="button" data-win-action="minimize"
+                                                aria-expanded="true" aria-label="Minimize window">−</button>
+                                        </div>
+                                    </div>
+                                    <div class="window-body">
+                                        <div class="terminal-block">
+                                            <div class="terminal-line" style="margin-top: 8px;"><span
+                                                    class="terminal-prompt">$</span> working on...</div>
+                                            <div class="terminal-line terminal-muted">
+                                                Finishing my dissertation!</div>
+                                            <div class="terminal-line" style="margin-top: 8px;"><span
+                                                    class="terminal-prompt">$</span> reading...</div>
+                                            <div class="terminal-line terminal-muted">
+                                                Literature on socially shared regulation of learning...and Dungeon
+                                                Crawler
+                                                Carl</div>
+                                            <div class="terminal-line" style="margin-top: 8px;"><span
+                                                    class="terminal-prompt">$</span> listening to...</div>
+                                            <div class="terminal-line terminal-muted">
+                                                Lo-fi anime soundtracks</div>
+                                            <div class="terminal-line" style="margin-top: 8px;"><span
+                                                    class="terminal-prompt">$</span> my research labs</div>
+                                            <div class="terminal-line">LearnDialogue/ &nbsp; IARG/ &nbsp; INVITE-AI/
+                                            </div>
+                                        </div>
+                                        <div class="chip-list" style="margin-top: 12px;">
+                                            <a class="chip chip--chartreuse" href="https://www.learndialogue.org/"
+                                                target="_blank" rel="noopener noreferrer">LearnDialogue Lab ↗</a>
+                                            <a class="chip chip--chartreuse" href="https://iarg.cise.ufl.edu/"
+                                                target="_blank" rel="noopener noreferrer">IARG ↗</a>
+                                            <a class="chip chip--teal" href="https://invite.illinois.edu/"
+                                                target="_blank" rel="noopener noreferrer">INVITE AI Institute ↗</a>
+                                        </div>
+                                    </div>
+                                </section>
+
+                                <!-- Window 4: stickers_and_links.exe (Hand-drawn art dropzone + Quick Links) -->
+                                <section class="retro-window" data-draggable="true"
+                                    aria-label="Quick Links and Sticker Pinboard">
+                                    <div class="window-titlebar window-titlebar--butter">
+                                        <div class="window-titlebar-left">
+                                            <span class="window-title-text">pinboard_and_art.exe</span>
+                                        </div>
+                                        <div class="window-controls">
+                                            <button class="win-btn" type="button" data-win-action="minimize"
+                                                aria-expanded="true" aria-label="Minimize window">−</button>
+                                        </div>
+                                    </div>
+                                    <div class="window-body stack-sm">
+                                        <h3 style="margin-bottom: 4px;">Hand-Drawn Sticker Corner</h3>
+                                        <div class="art-slot" data-art-slot>
+                                            <img src="images/stickers/desk-doodle.png"
+                                                alt="Toni's custom desktop illustration" hidden>
+                                            <div class="art-slot-placeholder">
+                                                <strong>Custom Art Slot (No AI Art)</strong><br>
+                                                Drop your own drawing or pixel icon at<br>
+                                                <code>images/stickers/desk-doodle.png</code>
+                                            </div>
+                                        </div>
+
+                                        <h3 style="margin-top: 16px; margin-bottom: 6px;">Quick Portals</h3>
+                                        <div class="chip-list">
+                                            <a class="btn-retro" href="research.html">Publications</a>
+                                            <a class="btn-retro btn-retro--cream" href="personal.html">Personal</a>
+                                            <!-- Hidden until ready to publish:
+                                            <a class="btn-retro btn-retro--cream" href="blog.html">Blog &amp; Substack</a>
+                                            <a class="btn-retro btn-retro--teal" href="#" data-config-href="profiles.substackUrl" target="_blank" rel="noopener noreferrer">Substack ↗</a>
+                                            -->
+                                            <a class="btn-retro btn-retro--teal" href="contact.html">Say Hello</a>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
                         </div>
                     </div>
                 </div>
