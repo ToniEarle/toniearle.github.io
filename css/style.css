@@ -815,18 +815,12 @@ code, pre {
     background: #ffffff;
 }
 
-.cv-frame-wrap {
-    width: 100%;
-    overflow: hidden;
-    background: #ffffff;
-}
-
 .cv-frame-wrap iframe {
-    display: block;
     width: 100%;
-    height: 82vh;
+    height: 80vh;
     min-height: 760px;
-    border: 0;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
     background: #ffffff;
 }
 

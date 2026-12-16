@@ -87,10 +87,6 @@
         const { escapeHtml } = window.RetroSite;
         container.innerHTML = filtered
             .map((pub) => {
-                const tagsHtml = (pub.tags || [])
-                    .map((t) => `<span class="chip">${escapeHtml(t)}</span>`)
-                    .join("");
-
                 const linksHtml = [
                     pub.doiUrl ? `<a class="btn-retro" href="${escapeHtml(pub.doiUrl)}" target="_blank" rel="noopener noreferrer">DOI / Publisher ↗</a>` : "",
                     pub.pdfUrl ? `<a class="btn-retro btn-retro--cream" href="${escapeHtml(pub.pdfUrl)}" target="_blank" rel="noopener noreferrer">PDF ↗</a>` : "",
@@ -118,7 +114,6 @@
                         <h3 class="pub-title">${escapeHtml(pub.title)}</h3>
                         <p class="pub-authors">${escapeHtml(pub.authors)}</p>
                         <p class="pub-venue">${escapeHtml(pub.venue)}</p>
-                        ${tagsHtml ? `<div class="chip-list" style="margin-bottom: 12px;">${tagsHtml}</div>` : ""}
                         ${linksHtml ? `<div class="hero-actions">${linksHtml}</div>` : ""}
                         ${abstractHtml}
                         ${bibtexHtml}
