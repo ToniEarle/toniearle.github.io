@@ -1,9 +1,9 @@
 {
-  "lastSynced": "2026-12-16",
+  "lastSynced": "2026-12-21",
   "source": "OpenAlex",
   "metrics": {
     "totalPublications": 12,
-    "totalCitations": 75,
+    "totalCitations": 79,
     "hIndex": null
   },
   "publications": [
@@ -105,7 +105,7 @@
       "year": 2025,
       "venue": "Lecture notes in computer science",
       "type": "Conference Paper",
-      "citations": 3,
+      "citations": 5,
       "doiUrl": "https://doi.org/10.1007/978-3-031-98420-4_33",
       "pdfUrl": "",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:zYLM7Y9cAGgC",
@@ -199,7 +199,7 @@
       "year": 2023,
       "venue": "Lecture notes in computer science",
       "type": "Conference Paper",
-      "citations": 16,
+      "citations": 18,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:u-x6o8ySG0sC",
       "doiUrl": "https://doi.org/10.1007/978-3-031-36272-9_50",
       "tags": [
