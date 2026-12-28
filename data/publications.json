@@ -1,9 +1,9 @@
 {
-  "lastSynced": "2026-12-21",
+  "lastSynced": "2026-12-28",
   "source": "OpenAlex",
   "metrics": {
     "totalPublications": 12,
-    "totalCitations": 79,
+    "totalCitations": 80,
     "hIndex": null
   },
   "publications": [
@@ -14,7 +14,7 @@
       "type": "Conference Paper",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:Tyk-4Ss8FVUC",
       "year": 2026,
-      "venue": "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+      "venue": "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
       "doiUrl": "https://doi.org/10.1007/978-3-032-27582-0_27",
       "tags": [
         "Qualitative research",
@@ -48,7 +48,7 @@
       "title": "A Near-Peer Reflective Agent for K-12 Collaborative Problem-Solving",
       "authors": "Toni V. Earle-Randell",
       "year": 2026,
-      "venue": "Communications in computer and information science",
+      "venue": "Communications in Computer and Information Science",
       "type": "Conference Paper",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:eQOLeE2rZwMC",
       "doiUrl": "https://doi.org/10.1007/978-3-032-29794-5_61",
@@ -103,7 +103,7 @@
       "title": "How Virtual Agents Can Shape Human-Human Collaboration: A Systematic Review",
       "authors": "Toni V. Earle-Randell, Shan Zhang, Noah L. Schroeder, Kristy Elizabeth Boyer, Emmanuel Dorley",
       "year": 2025,
-      "venue": "Lecture notes in computer science",
+      "venue": "Lecture Notes in Computer Science",
       "type": "Conference Paper",
       "citations": 5,
       "doiUrl": "https://doi.org/10.1007/978-3-031-98420-4_33",
@@ -144,7 +144,7 @@
       "year": 2024,
       "venue": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
       "type": "Conference Paper",
-      "citations": 29,
+      "citations": 30,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:d1gkVwhDpl0C",
       "doiUrl": "https://doi.org/10.1145/3626252.3630881",
       "abstract": "With the increasing prevalence of large language models (LLMs) such as ChatGPT, there is a growing need to integrate natural language processing (NLP) into K-12 education to better prepare young learners for the future AI landscape. NLP, a sub-field of AI that serves as the foundation of LLMs and many advanced AI applications, holds the potential to enrich learning in core subjects in K-12 classrooms. In this experience report, we present our efforts to integrate NLP into science classrooms with 98 middle school students across two US states, aiming to increase students' experience and engagement with NLP models through textual data analyses and visualizations. We designed learning activities, developed an NLP-based interactive visualization platform, and facilitated classroom learning in close collaboration with middle school science teachers. This experience report aims to contribute to the growing body of work on integrating NLP into K-12 education by providing insights and practical guidelines for practitioners, researchers, and curriculum designers.",
@@ -176,7 +176,7 @@
     {
       "id": "oa-predicting-and-analyzing-students-higher-order-q",
       "title": "Predicting and Analyzing Students’ Higher-Order Questions in Collaborative Problem-Solving",
-      "authors": "Shan ZHANG, Toni V. Earle-Randell, Qian SHEN, Anthony F. Botelho, Maya Israel, Kristy Elizabeth Boyer, Collin F. Lynch, Eric Wiebe",
+      "authors": "Shan Zhang, Toni V. Earle-Randell, Qian SHEN, Anthony F. Botelho, Maya Israel, Kristy Elizabeth Boyer, Collin F. Lynch, Eric Wiebe",
       "year": 2024,
       "venue": "International Conference on Computers in Education",
       "type": "Conference Paper",
@@ -197,7 +197,7 @@
       "title": "Confusion, Conflict, Consensus: Modeling Dialogue Processes During Collaborative Learning with Hidden Markov Models",
       "authors": "Toni V. Earle-Randell, Joseph B. Wiggins, Julianna Martinez Ruiz, Mehmet Celepkolu, Kristy Elizabeth Boyer, Collin F. Lynch, Maya Israel, Eric Wiebe",
       "year": 2023,
-      "venue": "Lecture notes in computer science",
+      "venue": "Lecture Notes in Computer Science",
       "type": "Conference Paper",
       "citations": 18,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lyj-k7oAAAAJ&pagesize=100&citation_for_view=Lyj-k7oAAAAJ:u-x6o8ySG0sC",
